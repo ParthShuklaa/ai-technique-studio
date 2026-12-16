@@ -57,6 +57,10 @@ Ten step-by-step Colab notebooks (no keys needed) are in [`day2-colab-demos/`](d
 
 [`day2-bridge-sample/`](day2-bridge-sample/README.md): Express `/api/ask` calling a Python agent with SLM-first, LLM-fallback routing, with run steps, exercises and the Day 2 commit-and-submit checklist. Practice only; Day 2 is evaluated in your capstone repo.
 
+## Capstone blueprint
+
+[`docs/CAPSTONE_BLUEPRINT.md`](docs/CAPSTONE_BLUEPRINT.md): how to start and build any of the 11 capstone projects (structure, endpoints, day-by-day build, panel).
+
 ## Model modes (set in `.env`)
 
 | `LLM_MODE` | What it does | Needs |
