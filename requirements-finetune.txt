@@ -1,0 +1,8 @@
+# Optional extras (about 2 GB to install, because of PyTorch)
+# 1. Real embeddings for RAG (all-MiniLM-L6-v2). Without it, the app uses TF-IDF keyword retrieval.
+sentence-transformers>=3.0
+# 2. Real LoRA fine-tuning on page 3
+torch>=2.2
+transformers>=4.44
+peft>=0.12
+accelerate>=0.33

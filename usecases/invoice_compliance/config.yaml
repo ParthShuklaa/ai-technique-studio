@@ -1,0 +1,21 @@
+title: Invoice compliance
+industry: Finance and procurement
+problem: Accounts payable checks thousands of vendor invoices a month against contract
+  C-2291. Each check must return one rule code, and the answer must quote the contract.
+labels:
+- RATE_ABOVE_CONTRACT
+- LATE_INVOICE
+- FREIGHT_NOT_ALLOWED
+- DUPLICATE
+- OK
+few_shot_cues:
+  freight: FREIGHT_NOT_ALLOWED
+  same po: DUPLICATE
+zero_shot_cues:
+  freight: Transport issue
+  same po: Possible duplicate
+  days after: Late
+  bills: Overcharged
+default_label: OK
+generic_answer: Invoices are usually checked against the agreed contract terms before
+  payment.

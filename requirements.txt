@@ -1,0 +1,9 @@
+# Core lab (runs on any laptop, no GPU, no keys)
+streamlit>=1.50
+pandas>=2.0
+numpy>=1.26
+scikit-learn>=1.4
+python-dotenv>=1.0
+pyyaml>=6.0
+openai>=1.40
+pytest>=8.0

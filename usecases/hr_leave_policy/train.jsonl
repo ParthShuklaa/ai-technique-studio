@@ -1,0 +1,200 @@
+{"question": "Can Karan carry forward 7 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "Can Priya carry forward 7 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "Can Asha carry forward 10 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "Vikram wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "How many days a week can Karan work from home?", "label": "WORK_FROM_HOME"}
+{"question": "Rohan has 14 unused earned leave days. How many can carry forward?", "label": "EARNED_LEAVE"}
+{"question": "If Vikram takes 14 days of sick leave, what proof is required?", "label": "SICK_LEAVE"}
+{"question": "If Asha takes 11 days of sick leave, what proof is required?", "label": "SICK_LEAVE"}
+{"question": "Can Vikram carry forward 13 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "Rohan wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "How many days a week can Karan work from home?", "label": "WORK_FROM_HOME"}
+{"question": "How many days a week can Meera work from home?", "label": "WORK_FROM_HOME"}
+{"question": "If Karan takes 7 days of sick leave, what proof is required?", "label": "SICK_LEAVE"}
+{"question": "Can Vikram carry forward 14 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "How many days a week can Asha work from home?", "label": "WORK_FROM_HOME"}
+{"question": "If Rohan takes 10 days of sick leave, what proof is required?", "label": "SICK_LEAVE"}
+{"question": "If Priya takes 8 days of sick leave, what proof is required?", "label": "SICK_LEAVE"}
+{"question": "How many days a week can Asha work from home?", "label": "WORK_FROM_HOME"}
+{"question": "Meera wants to work from home 7 days a week. What is allowed?", "label": "WORK_FROM_HOME"}
+{"question": "Meera wants to work from home 8 days a week. What is allowed?", "label": "WORK_FROM_HOME"}
+{"question": "How many days a week can Asha work from home?", "label": "WORK_FROM_HOME"}
+{"question": "Can Meera carry forward 5 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "If Asha takes 10 days of sick leave, what proof is required?", "label": "SICK_LEAVE"}
+{"question": "Meera wants to work from home 12 days a week. What is allowed?", "label": "WORK_FROM_HOME"}
+{"question": "Can Asha carry forward 10 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "Meera wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "Rohan wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "Meera wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "How many casual leave days does Asha have in a year?", "label": "CASUAL_LEAVE"}
+{"question": "Priya has 3 unused earned leave days. How many can carry forward?", "label": "EARNED_LEAVE"}
+{"question": "Karan is sick for 5 days. Is a medical certificate needed?", "label": "SICK_LEAVE"}
+{"question": "How many casual leave days does Vikram have in a year?", "label": "CASUAL_LEAVE"}
+{"question": "How many days a week can Rohan work from home?", "label": "WORK_FROM_HOME"}
+{"question": "How many days a week can Vikram work from home?", "label": "WORK_FROM_HOME"}
+{"question": "How many days a week can Asha work from home?", "label": "WORK_FROM_HOME"}
+{"question": "How many days a week can Karan work from home?", "label": "WORK_FROM_HOME"}
+{"question": "Karan has 12 unused earned leave days. How many can carry forward?", "label": "EARNED_LEAVE"}
+{"question": "Can Rohan carry forward 9 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "Rohan wants to work from home 3 days a week. What is allowed?", "label": "WORK_FROM_HOME"}
+{"question": "Priya is sick for 8 days. Is a medical certificate needed?", "label": "SICK_LEAVE"}
+{"question": "Karan has 14 unused earned leave days. How many can carry forward?", "label": "EARNED_LEAVE"}
+{"question": "If Karan takes 3 days of sick leave, what proof is required?", "label": "SICK_LEAVE"}
+{"question": "Vikram wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "Asha has 5 unused earned leave days. How many can carry forward?", "label": "EARNED_LEAVE"}
+{"question": "Rohan wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "Karan is sick for 9 days. Is a medical certificate needed?", "label": "SICK_LEAVE"}
+{"question": "How many casual leave days does Asha have in a year?", "label": "CASUAL_LEAVE"}
+{"question": "Asha wants to work from home 14 days a week. What is allowed?", "label": "WORK_FROM_HOME"}
+{"question": "If Priya takes 5 days of sick leave, what proof is required?", "label": "SICK_LEAVE"}
+{"question": "Vikram wants to work from home 9 days a week. What is allowed?", "label": "WORK_FROM_HOME"}
+{"question": "Karan is sick for 3 days. Is a medical certificate needed?", "label": "SICK_LEAVE"}
+{"question": "Priya is sick for 13 days. Is a medical certificate needed?", "label": "SICK_LEAVE"}
+{"question": "How many casual leave days does Priya have in a year?", "label": "CASUAL_LEAVE"}
+{"question": "Priya wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "Meera wants to work from home 3 days a week. What is allowed?", "label": "WORK_FROM_HOME"}
+{"question": "Vikram wants to work from home 3 days a week. What is allowed?", "label": "WORK_FROM_HOME"}
+{"question": "Asha is sick for 6 days. Is a medical certificate needed?", "label": "SICK_LEAVE"}
+{"question": "Priya wants to work from home 5 days a week. What is allowed?", "label": "WORK_FROM_HOME"}
+{"question": "How many casual leave days does Karan have in a year?", "label": "CASUAL_LEAVE"}
+{"question": "If Rohan takes 6 days of sick leave, what proof is required?", "label": "SICK_LEAVE"}
+{"question": "Priya has 10 unused earned leave days. How many can carry forward?", "label": "EARNED_LEAVE"}
+{"question": "Rohan wants to work from home 12 days a week. What is allowed?", "label": "WORK_FROM_HOME"}
+{"question": "How many days a week can Karan work from home?", "label": "WORK_FROM_HOME"}
+{"question": "Asha is sick for 7 days. Is a medical certificate needed?", "label": "SICK_LEAVE"}
+{"question": "How many days a week can Vikram work from home?", "label": "WORK_FROM_HOME"}
+{"question": "Priya is sick for 7 days. Is a medical certificate needed?", "label": "SICK_LEAVE"}
+{"question": "Rohan has 7 unused earned leave days. How many can carry forward?", "label": "EARNED_LEAVE"}
+{"question": "Rohan wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "Rohan is sick for 14 days. Is a medical certificate needed?", "label": "SICK_LEAVE"}
+{"question": "Can Vikram carry forward 7 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "Karan wants to work from home 13 days a week. What is allowed?", "label": "WORK_FROM_HOME"}
+{"question": "Meera wants to work from home 9 days a week. What is allowed?", "label": "WORK_FROM_HOME"}
+{"question": "How many days a week can Rohan work from home?", "label": "WORK_FROM_HOME"}
+{"question": "Karan is sick for 11 days. Is a medical certificate needed?", "label": "SICK_LEAVE"}
+{"question": "Can Priya carry forward 13 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "If Priya takes 7 days of sick leave, what proof is required?", "label": "SICK_LEAVE"}
+{"question": "Karan is sick for 10 days. Is a medical certificate needed?", "label": "SICK_LEAVE"}
+{"question": "Can Asha carry forward 12 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "How many casual leave days does Vikram have in a year?", "label": "CASUAL_LEAVE"}
+{"question": "If Vikram takes 13 days of sick leave, what proof is required?", "label": "SICK_LEAVE"}
+{"question": "Rohan wants to work from home 11 days a week. What is allowed?", "label": "WORK_FROM_HOME"}
+{"question": "Priya is sick for 5 days. Is a medical certificate needed?", "label": "SICK_LEAVE"}
+{"question": "If Meera takes 14 days of sick leave, what proof is required?", "label": "SICK_LEAVE"}
+{"question": "If Karan takes 11 days of sick leave, what proof is required?", "label": "SICK_LEAVE"}
+{"question": "How many days a week can Meera work from home?", "label": "WORK_FROM_HOME"}
+{"question": "Priya wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "Asha wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "Can Meera carry forward 12 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "Can Priya carry forward 13 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "How many casual leave days does Asha have in a year?", "label": "CASUAL_LEAVE"}
+{"question": "If Asha takes 7 days of sick leave, what proof is required?", "label": "SICK_LEAVE"}
+{"question": "If Rohan takes 10 days of sick leave, what proof is required?", "label": "SICK_LEAVE"}
+{"question": "Meera is sick for 8 days. Is a medical certificate needed?", "label": "SICK_LEAVE"}
+{"question": "If Rohan takes 5 days of sick leave, what proof is required?", "label": "SICK_LEAVE"}
+{"question": "Asha wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "How many casual leave days does Karan have in a year?", "label": "CASUAL_LEAVE"}
+{"question": "Priya wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "Meera wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "Can Karan carry forward 12 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "Asha wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "If Asha takes 10 days of sick leave, what proof is required?", "label": "SICK_LEAVE"}
+{"question": "Karan is sick for 8 days. Is a medical certificate needed?", "label": "SICK_LEAVE"}
+{"question": "Can Vikram carry forward 6 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "If Vikram takes 12 days of sick leave, what proof is required?", "label": "SICK_LEAVE"}
+{"question": "Rohan wants to work from home 12 days a week. What is allowed?", "label": "WORK_FROM_HOME"}
+{"question": "Can Karan carry forward 7 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "Can Priya carry forward 9 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "Karan wants to work from home 12 days a week. What is allowed?", "label": "WORK_FROM_HOME"}
+{"question": "Can Meera carry forward 9 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "Priya wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "Meera wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "How many casual leave days does Asha have in a year?", "label": "CASUAL_LEAVE"}
+{"question": "How many casual leave days does Vikram have in a year?", "label": "CASUAL_LEAVE"}
+{"question": "How many days a week can Rohan work from home?", "label": "WORK_FROM_HOME"}
+{"question": "How many days a week can Karan work from home?", "label": "WORK_FROM_HOME"}
+{"question": "If Rohan takes 13 days of sick leave, what proof is required?", "label": "SICK_LEAVE"}
+{"question": "If Karan takes 14 days of sick leave, what proof is required?", "label": "SICK_LEAVE"}
+{"question": "Priya wants to work from home 11 days a week. What is allowed?", "label": "WORK_FROM_HOME"}
+{"question": "Rohan wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "Can Vikram carry forward 11 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "How many casual leave days does Meera have in a year?", "label": "CASUAL_LEAVE"}
+{"question": "Meera wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "Karan wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "How many casual leave days does Meera have in a year?", "label": "CASUAL_LEAVE"}
+{"question": "How many casual leave days does Asha have in a year?", "label": "CASUAL_LEAVE"}
+{"question": "Priya wants to work from home 5 days a week. What is allowed?", "label": "WORK_FROM_HOME"}
+{"question": "Rohan wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "Can Meera carry forward 14 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "Karan wants to work from home 13 days a week. What is allowed?", "label": "WORK_FROM_HOME"}
+{"question": "Can Meera carry forward 6 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "How many days a week can Asha work from home?", "label": "WORK_FROM_HOME"}
+{"question": "Vikram has 12 unused earned leave days. How many can carry forward?", "label": "EARNED_LEAVE"}
+{"question": "How many casual leave days does Asha have in a year?", "label": "CASUAL_LEAVE"}
+{"question": "Rohan is sick for 8 days. Is a medical certificate needed?", "label": "SICK_LEAVE"}
+{"question": "Meera has 12 unused earned leave days. How many can carry forward?", "label": "EARNED_LEAVE"}
+{"question": "Meera is sick for 12 days. Is a medical certificate needed?", "label": "SICK_LEAVE"}
+{"question": "Priya wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "Can Asha carry forward 10 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "Asha wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "Can Asha carry forward 14 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "Meera has 11 unused earned leave days. How many can carry forward?", "label": "EARNED_LEAVE"}
+{"question": "If Rohan takes 7 days of sick leave, what proof is required?", "label": "SICK_LEAVE"}
+{"question": "How many days a week can Priya work from home?", "label": "WORK_FROM_HOME"}
+{"question": "Rohan wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "Vikram wants to work from home 11 days a week. What is allowed?", "label": "WORK_FROM_HOME"}
+{"question": "Karan wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "Can Meera carry forward 3 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "Vikram wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "Vikram has 13 unused earned leave days. How many can carry forward?", "label": "EARNED_LEAVE"}
+{"question": "If Vikram takes 4 days of sick leave, what proof is required?", "label": "SICK_LEAVE"}
+{"question": "Can Priya carry forward 8 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "Karan wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "Vikram is sick for 13 days. Is a medical certificate needed?", "label": "SICK_LEAVE"}
+{"question": "How many casual leave days does Asha have in a year?", "label": "CASUAL_LEAVE"}
+{"question": "Vikram wants to work from home 4 days a week. What is allowed?", "label": "WORK_FROM_HOME"}
+{"question": "Vikram is sick for 8 days. Is a medical certificate needed?", "label": "SICK_LEAVE"}
+{"question": "Rohan wants to work from home 8 days a week. What is allowed?", "label": "WORK_FROM_HOME"}
+{"question": "Can Karan carry forward 14 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "Karan has 7 unused earned leave days. How many can carry forward?", "label": "EARNED_LEAVE"}
+{"question": "Can Priya carry forward 8 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "Meera is sick for 12 days. Is a medical certificate needed?", "label": "SICK_LEAVE"}
+{"question": "How many days a week can Karan work from home?", "label": "WORK_FROM_HOME"}
+{"question": "Asha has 6 unused earned leave days. How many can carry forward?", "label": "EARNED_LEAVE"}
+{"question": "Vikram wants to work from home 11 days a week. What is allowed?", "label": "WORK_FROM_HOME"}
+{"question": "Asha has 9 unused earned leave days. How many can carry forward?", "label": "EARNED_LEAVE"}
+{"question": "If Meera takes 11 days of sick leave, what proof is required?", "label": "SICK_LEAVE"}
+{"question": "Karan wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "Can Rohan carry forward 11 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "Asha is sick for 3 days. Is a medical certificate needed?", "label": "SICK_LEAVE"}
+{"question": "If Priya takes 13 days of sick leave, what proof is required?", "label": "SICK_LEAVE"}
+{"question": "Can Asha carry forward 5 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "Meera is sick for 7 days. Is a medical certificate needed?", "label": "SICK_LEAVE"}
+{"question": "Can Priya carry forward 9 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "If Priya takes 9 days of sick leave, what proof is required?", "label": "SICK_LEAVE"}
+{"question": "Priya wants to work from home 9 days a week. What is allowed?", "label": "WORK_FROM_HOME"}
+{"question": "Can Asha carry forward 11 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "Rohan is sick for 13 days. Is a medical certificate needed?", "label": "SICK_LEAVE"}
+{"question": "Karan wants to work from home 9 days a week. What is allowed?", "label": "WORK_FROM_HOME"}
+{"question": "Vikram is sick for 7 days. Is a medical certificate needed?", "label": "SICK_LEAVE"}
+{"question": "Meera has 5 unused earned leave days. How many can carry forward?", "label": "EARNED_LEAVE"}
+{"question": "How many casual leave days does Meera have in a year?", "label": "CASUAL_LEAVE"}
+{"question": "Can Rohan carry forward 4 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "Asha wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "How many days a week can Vikram work from home?", "label": "WORK_FROM_HOME"}
+{"question": "How many days a week can Karan work from home?", "label": "WORK_FROM_HOME"}
+{"question": "How many casual leave days does Karan have in a year?", "label": "CASUAL_LEAVE"}
+{"question": "How many casual leave days does Asha have in a year?", "label": "CASUAL_LEAVE"}
+{"question": "Vikram wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "Rohan is sick for 5 days. Is a medical certificate needed?", "label": "SICK_LEAVE"}
+{"question": "How many days a week can Rohan work from home?", "label": "WORK_FROM_HOME"}
+{"question": "Rohan wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "Vikram wants to work from home 14 days a week. What is allowed?", "label": "WORK_FROM_HOME"}
+{"question": "If Rohan takes 14 days of sick leave, what proof is required?", "label": "SICK_LEAVE"}
+{"question": "Asha wants to work from home 8 days a week. What is allowed?", "label": "WORK_FROM_HOME"}
+{"question": "Karan wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE"}
+{"question": "Vikram has 12 unused earned leave days. How many can carry forward?", "label": "EARNED_LEAVE"}
+{"question": "Priya wants to work from home 10 days a week. What is allowed?", "label": "WORK_FROM_HOME"}
+{"question": "Can Priya carry forward 9 days of earned leave to next year?", "label": "EARNED_LEAVE"}
+{"question": "How many days a week can Priya work from home?", "label": "WORK_FROM_HOME"}
+{"question": "Can Vikram carry forward 8 days of earned leave to next year?", "label": "EARNED_LEAVE"}

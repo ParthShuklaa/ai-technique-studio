@@ -1,0 +1,20 @@
+{"question": "Rohan wants a casual leave day next Friday. How many casual days do we get a year?", "label": "CASUAL_LEAVE", "fact": "3 casual", "source": "casual_leave.md"}
+{"question": "How many casual leave days does Priya have in a year?", "label": "CASUAL_LEAVE", "fact": "3 casual", "source": "casual_leave.md"}
+{"question": "Asha needs a personal day for a family function. What is the yearly allowance for that type of leave?", "label": "CASUAL_LEAVE", "fact": "3 casual", "source": "casual_leave.md"}
+{"question": "Rohan needs a personal day for a family function. What is the yearly allowance for that type of leave?", "label": "CASUAL_LEAVE", "fact": "3 casual", "source": "casual_leave.md"}
+{"question": "Karan needs a personal day for a family function. What is the yearly allowance for that type of leave?", "label": "CASUAL_LEAVE", "fact": "3 casual", "source": "casual_leave.md"}
+{"question": "Karan is sick for 10 days. Is a medical certificate needed?", "label": "SICK_LEAVE", "fact": "more than 2", "source": "sick_leave.md"}
+{"question": "If Asha takes 10 days of sick leave, what proof is required?", "label": "SICK_LEAVE", "fact": "more than 2", "source": "sick_leave.md"}
+{"question": "Vikram had fever and missed 13 days of work. When do we ask for a doctor's note?", "label": "SICK_LEAVE", "fact": "more than 2", "source": "sick_leave.md"}
+{"question": "Asha had fever and missed 7 days of work. When do we ask for a doctor's note?", "label": "SICK_LEAVE", "fact": "more than 2", "source": "sick_leave.md"}
+{"question": "Priya had fever and missed 12 days of work. When do we ask for a doctor's note?", "label": "SICK_LEAVE", "fact": "more than 2", "source": "sick_leave.md"}
+{"question": "Karan has 7 unused earned leave days. How many can carry forward?", "label": "EARNED_LEAVE", "fact": "10 unused", "source": "earned_leave.md"}
+{"question": "Can Karan carry forward 9 days of earned leave to next year?", "label": "EARNED_LEAVE", "fact": "10 unused", "source": "earned_leave.md"}
+{"question": "Rohan did not use 14 of this year's annual days. What is the limit that rolls over?", "label": "EARNED_LEAVE", "fact": "10 unused", "source": "earned_leave.md"}
+{"question": "Asha did not use 7 of this year's annual days. What is the limit that rolls over?", "label": "EARNED_LEAVE", "fact": "10 unused", "source": "earned_leave.md"}
+{"question": "Asha did not use 8 of this year's annual days. What is the limit that rolls over?", "label": "EARNED_LEAVE", "fact": "10 unused", "source": "earned_leave.md"}
+{"question": "Rohan wants to work from home 9 days a week. What is allowed?", "label": "WORK_FROM_HOME", "fact": "2 days a week", "source": "work_from_home.md"}
+{"question": "How many days a week can Rohan work from home?", "label": "WORK_FROM_HOME", "fact": "2 days a week", "source": "work_from_home.md"}
+{"question": "Meera asks to do remote working 11 days each week. What does the policy permit?", "label": "WORK_FROM_HOME", "fact": "2 days a week", "source": "work_from_home.md"}
+{"question": "Karan asks to do remote working 8 days each week. What does the policy permit?", "label": "WORK_FROM_HOME", "fact": "2 days a week", "source": "work_from_home.md"}
+{"question": "Asha asks to do remote working 7 days each week. What does the policy permit?", "label": "WORK_FROM_HOME", "fact": "2 days a week", "source": "work_from_home.md"}

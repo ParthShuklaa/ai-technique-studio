@@ -1,0 +1,20 @@
+{"question": "Acme Cloud clause: 'Customer liability shall be unlimited.' What is our playbook position?", "label": "LIABILITY_HIGH", "fact": "1x annual fees", "source": "playbook_liability.md"}
+{"question": "The Nova Analytics draft removes the liability cap entirely. What cap do we insist on?", "label": "LIABILITY_HIGH", "fact": "1x annual fees", "source": "playbook_liability.md"}
+{"question": "Orbit Software wants us to be responsible for every loss with no ceiling. How do we respond?", "label": "LIABILITY_HIGH", "fact": "1x annual fees", "source": "playbook_liability.md"}
+{"question": "Orbit Software wants us to be responsible for every loss with no ceiling. How do we respond?", "label": "LIABILITY_HIGH", "fact": "1x annual fees", "source": "playbook_liability.md"}
+{"question": "Zen Logistics wants us to be responsible for every loss with no ceiling. How do we respond?", "label": "LIABILITY_HIGH", "fact": "1x annual fees", "source": "playbook_liability.md"}
+{"question": "Acme Cloud clause: 'All intellectual property in deliverables stays with the vendor.' What do we require?", "label": "IP_HIGH", "fact": "client owns", "source": "playbook_ip.md"}
+{"question": "The Acme Cloud contract says the vendor owns the intellectual property it builds for us. Our stance?", "label": "IP_HIGH", "fact": "client owns", "source": "playbook_ip.md"}
+{"question": "Orbit Software wants to keep the reports and code it creates for us. Who should own the work product?", "label": "IP_HIGH", "fact": "client owns", "source": "playbook_ip.md"}
+{"question": "Delta Services wants to keep the reports and code it creates for us. Who should own the work product?", "label": "IP_HIGH", "fact": "client owns", "source": "playbook_ip.md"}
+{"question": "Acme Cloud wants to keep the reports and code it creates for us. Who should own the work product?", "label": "IP_HIGH", "fact": "client owns", "source": "playbook_ip.md"}
+{"question": "Delta Services clause: 'The agreement will renew automatically each year.' What notice do we ask for?", "label": "RENEWAL_MEDIUM", "fact": "90 days", "source": "playbook_renewal.md"}
+{"question": "The Nova Analytics contract has auto renew with no exit. What is our standard?", "label": "RENEWAL_MEDIUM", "fact": "90 days", "source": "playbook_renewal.md"}
+{"question": "Nova Analytics wants the term to roll over every year unless cancelled a week before. What do we accept?", "label": "RENEWAL_MEDIUM", "fact": "90 days", "source": "playbook_renewal.md"}
+{"question": "Nova Analytics wants the term to roll over every year unless cancelled a week before. What do we accept?", "label": "RENEWAL_MEDIUM", "fact": "90 days", "source": "playbook_renewal.md"}
+{"question": "Delta Services wants the term to roll over every year unless cancelled a week before. What do we accept?", "label": "RENEWAL_MEDIUM", "fact": "90 days", "source": "playbook_renewal.md"}
+{"question": "Zen Logistics clause: 'Payment is due within 30 days.' What payment term do we prefer?", "label": "PAYMENT_LOW", "fact": "60 days", "source": "playbook_payment.md"}
+{"question": "The Delta Services draft asks us to pay invoices in 15 days. What is our usual pay term?", "label": "PAYMENT_LOW", "fact": "60 days", "source": "playbook_payment.md"}
+{"question": "Delta Services expects settlement of bills quickly after receipt. How long do we normally take to pay?", "label": "PAYMENT_LOW", "fact": "60 days", "source": "playbook_payment.md"}
+{"question": "Zen Logistics expects settlement of bills quickly after receipt. How long do we normally take to pay?", "label": "PAYMENT_LOW", "fact": "60 days", "source": "playbook_payment.md"}
+{"question": "Nova Analytics expects settlement of bills quickly after receipt. How long do we normally take to pay?", "label": "PAYMENT_LOW", "fact": "60 days", "source": "playbook_payment.md"}

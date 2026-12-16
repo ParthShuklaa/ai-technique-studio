@@ -1,0 +1,250 @@
+{"question": "Invoice INV-3449 for steel pipes matches the contract and was raised within 21 days. When will it be paid?", "label": "OK"}
+{"question": "INV-9785: vendor charged Rs 3,450/unit for valves. What price did we agree in the contract?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "Invoice INV-1982 has the same PO and amount as INV-6400. What do we do with it?", "label": "DUPLICATE"}
+{"question": "Invoice INV-9922 adds freight of Rs 8,000. Who pays for freight?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "Invoice INV-1472 adds freight of Rs 8,000. Who pays for freight?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "INV-5246 arrived 71 days after the goods were delivered. How long does the vendor have to invoice?", "label": "LATE_INVOICE"}
+{"question": "INV-2887 looks like INV-7636: same PO number, same amount. How do we treat it?", "label": "DUPLICATE"}
+{"question": "Invoice INV-8933 was raised 77 days after delivery. What is the deadline for invoices?", "label": "LATE_INVOICE"}
+{"question": "Invoice INV-5835 adds freight of Rs 4,500. Who pays for freight?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "INV-2612 includes a freight line of Rs 12,000 for steel pipes. Is freight payable by us?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "INV-7689 includes a freight line of Rs 4,500 for cement bags. Is freight payable by us?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "Invoice INV-4143 was raised 73 days after delivery. What is the deadline for invoices?", "label": "LATE_INVOICE"}
+{"question": "Invoice INV-4524 for cement bags matches the contract and was raised within 3 days. When will it be paid?", "label": "OK"}
+{"question": "Invoice INV-3718 adds freight of Rs 12,000. Who pays for freight?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "INV-4460 looks like INV-3248: same PO number, same amount. How do we treat it?", "label": "DUPLICATE"}
+{"question": "INV-7334 is correct on rate and timing. What are the payment terms?", "label": "OK"}
+{"question": "Invoice INV-5351 bills cement bags at Rs 420 per bag. What is the contracted rate?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "Invoice INV-6940 has the same PO and amount as INV-6060. What do we do with it?", "label": "DUPLICATE"}
+{"question": "INV-9308 arrived 73 days after the goods were delivered. How long does the vendor have to invoice?", "label": "LATE_INVOICE"}
+{"question": "Invoice INV-9928 bills steel pipes at Rs 1,950 per metre. What is the contracted rate?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "Invoice INV-8619 was raised 80 days after delivery. What is the deadline for invoices?", "label": "LATE_INVOICE"}
+{"question": "Invoice INV-9834 bills copper wire at Rs 480 per metre. What is the contracted rate?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "INV-2479 includes a freight line of Rs 12,000 for cement bags. Is freight payable by us?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "Invoice INV-2139 bills copper wire at Rs 480 per metre. What is the contracted rate?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "INV-9282 looks like INV-8048: same PO number, same amount. How do we treat it?", "label": "DUPLICATE"}
+{"question": "INV-7735: vendor charged Rs 1,950/metre for steel pipes. What price did we agree in the contract?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "INV-1536 includes a freight line of Rs 8,000 for valves. Is freight payable by us?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "INV-6363 arrived 60 days after the goods were delivered. How long does the vendor have to invoice?", "label": "LATE_INVOICE"}
+{"question": "INV-8616 arrived 77 days after the goods were delivered. How long does the vendor have to invoice?", "label": "LATE_INVOICE"}
+{"question": "INV-9335 is correct on rate and timing. What are the payment terms?", "label": "OK"}
+{"question": "INV-2713 includes a freight line of Rs 12,000 for valves. Is freight payable by us?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "INV-2527 includes a freight line of Rs 4,500 for copper wire. Is freight payable by us?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "INV-1158: vendor charged Rs 1,950/metre for steel pipes. What price did we agree in the contract?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "Invoice INV-7267 adds freight of Rs 4,500. Who pays for freight?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "Invoice INV-6016 was raised 61 days after delivery. What is the deadline for invoices?", "label": "LATE_INVOICE"}
+{"question": "INV-4432: vendor charged Rs 480/metre for copper wire. What price did we agree in the contract?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "INV-2213 arrived 40 days after the goods were delivered. How long does the vendor have to invoice?", "label": "LATE_INVOICE"}
+{"question": "Invoice INV-9176 for valves matches the contract and was raised within 19 days. When will it be paid?", "label": "OK"}
+{"question": "INV-3147 looks like INV-7172: same PO number, same amount. How do we treat it?", "label": "DUPLICATE"}
+{"question": "Invoice INV-7126 bills valves at Rs 3,450 per unit. What is the contracted rate?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "INV-3426: vendor charged Rs 1,950/metre for steel pipes. What price did we agree in the contract?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "INV-6764 arrived 48 days after the goods were delivered. How long does the vendor have to invoice?", "label": "LATE_INVOICE"}
+{"question": "INV-2680 is correct on rate and timing. What are the payment terms?", "label": "OK"}
+{"question": "INV-5498 is correct on rate and timing. What are the payment terms?", "label": "OK"}
+{"question": "Invoice INV-2592 adds freight of Rs 8,000. Who pays for freight?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "INV-5150 is correct on rate and timing. What are the payment terms?", "label": "OK"}
+{"question": "Invoice INV-4848 was raised 45 days after delivery. What is the deadline for invoices?", "label": "LATE_INVOICE"}
+{"question": "Invoice INV-7596 bills cement bags at Rs 420 per bag. What is the contracted rate?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "Invoice INV-7227 bills valves at Rs 3,450 per unit. What is the contracted rate?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "Invoice INV-5526 adds freight of Rs 12,000. Who pays for freight?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "Invoice INV-7924 bills steel pipes at Rs 1,950 per metre. What is the contracted rate?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "INV-5949 includes a freight line of Rs 4,500 for cement bags. Is freight payable by us?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "Invoice INV-9702 adds freight of Rs 4,500. Who pays for freight?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "INV-4515 is correct on rate and timing. What are the payment terms?", "label": "OK"}
+{"question": "Invoice INV-2013 has the same PO and amount as INV-8381. What do we do with it?", "label": "DUPLICATE"}
+{"question": "INV-6573: vendor charged Rs 1,950/metre for steel pipes. What price did we agree in the contract?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "INV-9849 arrived 39 days after the goods were delivered. How long does the vendor have to invoice?", "label": "LATE_INVOICE"}
+{"question": "Invoice INV-2402 for steel pipes matches the contract and was raised within 4 days. When will it be paid?", "label": "OK"}
+{"question": "Invoice INV-6464 bills cement bags at Rs 420 per bag. What is the contracted rate?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "Invoice INV-5569 was raised 46 days after delivery. What is the deadline for invoices?", "label": "LATE_INVOICE"}
+{"question": "INV-1319: vendor charged Rs 1,950/metre for steel pipes. What price did we agree in the contract?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "Invoice INV-8787 bills copper wire at Rs 480 per metre. What is the contracted rate?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "INV-4893 is correct on rate and timing. What are the payment terms?", "label": "OK"}
+{"question": "INV-4020 arrived 47 days after the goods were delivered. How long does the vendor have to invoice?", "label": "LATE_INVOICE"}
+{"question": "INV-1510 looks like INV-1996: same PO number, same amount. How do we treat it?", "label": "DUPLICATE"}
+{"question": "Invoice INV-7912 bills cement bags at Rs 420 per bag. What is the contracted rate?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "Invoice INV-5772 for cement bags matches the contract and was raised within 21 days. When will it be paid?", "label": "OK"}
+{"question": "INV-5345: vendor charged Rs 420/bag for cement bags. What price did we agree in the contract?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "Invoice INV-1409 bills steel pipes at Rs 1,950 per metre. What is the contracted rate?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "Invoice INV-1932 has the same PO and amount as INV-7041. What do we do with it?", "label": "DUPLICATE"}
+{"question": "INV-1601 includes a freight line of Rs 8,000 for steel pipes. Is freight payable by us?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "INV-8840 is correct on rate and timing. What are the payment terms?", "label": "OK"}
+{"question": "Invoice INV-9363 has the same PO and amount as INV-2868. What do we do with it?", "label": "DUPLICATE"}
+{"question": "Invoice INV-6531 for valves matches the contract and was raised within 4 days. When will it be paid?", "label": "OK"}
+{"question": "Invoice INV-5505 has the same PO and amount as INV-9984. What do we do with it?", "label": "DUPLICATE"}
+{"question": "INV-7521 is correct on rate and timing. What are the payment terms?", "label": "OK"}
+{"question": "Invoice INV-4456 bills cement bags at Rs 420 per bag. What is the contracted rate?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "Invoice INV-9288 bills valves at Rs 3,450 per unit. What is the contracted rate?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "INV-8259 looks like INV-7947: same PO number, same amount. How do we treat it?", "label": "DUPLICATE"}
+{"question": "Invoice INV-7062 has the same PO and amount as INV-6105. What do we do with it?", "label": "DUPLICATE"}
+{"question": "INV-4302 is correct on rate and timing. What are the payment terms?", "label": "OK"}
+{"question": "INV-7421 looks like INV-3112: same PO number, same amount. How do we treat it?", "label": "DUPLICATE"}
+{"question": "Invoice INV-1333 was raised 46 days after delivery. What is the deadline for invoices?", "label": "LATE_INVOICE"}
+{"question": "INV-2208 is correct on rate and timing. What are the payment terms?", "label": "OK"}
+{"question": "Invoice INV-4871 has the same PO and amount as INV-2684. What do we do with it?", "label": "DUPLICATE"}
+{"question": "INV-3093 looks like INV-9624: same PO number, same amount. How do we treat it?", "label": "DUPLICATE"}
+{"question": "INV-5781 includes a freight line of Rs 8,000 for cement bags. Is freight payable by us?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "INV-2697: vendor charged Rs 480/metre for copper wire. What price did we agree in the contract?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "INV-1744 looks like INV-4612: same PO number, same amount. How do we treat it?", "label": "DUPLICATE"}
+{"question": "Invoice INV-2121 adds freight of Rs 8,000. Who pays for freight?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "INV-8886: vendor charged Rs 1,950/metre for steel pipes. What price did we agree in the contract?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "Invoice INV-7018 adds freight of Rs 4,500. Who pays for freight?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "INV-6123 is correct on rate and timing. What are the payment terms?", "label": "OK"}
+{"question": "Invoice INV-6169 was raised 78 days after delivery. What is the deadline for invoices?", "label": "LATE_INVOICE"}
+{"question": "Invoice INV-9149 has the same PO and amount as INV-8055. What do we do with it?", "label": "DUPLICATE"}
+{"question": "Invoice INV-8141 adds freight of Rs 8,000. Who pays for freight?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "Invoice INV-2796 bills steel pipes at Rs 1,950 per metre. What is the contracted rate?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "Invoice INV-1117 bills steel pipes at Rs 1,950 per metre. What is the contracted rate?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "Invoice INV-4111 bills steel pipes at Rs 1,950 per metre. What is the contracted rate?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "INV-8529 includes a freight line of Rs 8,000 for copper wire. Is freight payable by us?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "Invoice INV-5082 was raised 60 days after delivery. What is the deadline for invoices?", "label": "LATE_INVOICE"}
+{"question": "INV-9201: vendor charged Rs 480/metre for copper wire. What price did we agree in the contract?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "INV-1920 looks like INV-6766: same PO number, same amount. How do we treat it?", "label": "DUPLICATE"}
+{"question": "INV-2106 is correct on rate and timing. What are the payment terms?", "label": "OK"}
+{"question": "Invoice INV-8900 has the same PO and amount as INV-4674. What do we do with it?", "label": "DUPLICATE"}
+{"question": "INV-8267 looks like INV-2204: same PO number, same amount. How do we treat it?", "label": "DUPLICATE"}
+{"question": "INV-8618 arrived 59 days after the goods were delivered. How long does the vendor have to invoice?", "label": "LATE_INVOICE"}
+{"question": "Invoice INV-9320 bills copper wire at Rs 480 per metre. What is the contracted rate?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "INV-3584: vendor charged Rs 1,950/metre for steel pipes. What price did we agree in the contract?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "INV-2099 looks like INV-2494: same PO number, same amount. How do we treat it?", "label": "DUPLICATE"}
+{"question": "INV-4673 arrived 80 days after the goods were delivered. How long does the vendor have to invoice?", "label": "LATE_INVOICE"}
+{"question": "INV-4595 arrived 58 days after the goods were delivered. How long does the vendor have to invoice?", "label": "LATE_INVOICE"}
+{"question": "INV-5728 is correct on rate and timing. What are the payment terms?", "label": "OK"}
+{"question": "INV-4705 looks like INV-8030: same PO number, same amount. How do we treat it?", "label": "DUPLICATE"}
+{"question": "INV-3529 includes a freight line of Rs 8,000 for cement bags. Is freight payable by us?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "Invoice INV-6456 for copper wire matches the contract and was raised within 16 days. When will it be paid?", "label": "OK"}
+{"question": "Invoice INV-3253 has the same PO and amount as INV-3538. What do we do with it?", "label": "DUPLICATE"}
+{"question": "INV-9431 includes a freight line of Rs 8,000 for steel pipes. Is freight payable by us?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "Invoice INV-4180 was raised 45 days after delivery. What is the deadline for invoices?", "label": "LATE_INVOICE"}
+{"question": "Invoice INV-5061 bills copper wire at Rs 480 per metre. What is the contracted rate?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "Invoice INV-2816 for copper wire matches the contract and was raised within 19 days. When will it be paid?", "label": "OK"}
+{"question": "INV-1534 includes a freight line of Rs 8,000 for cement bags. Is freight payable by us?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "INV-9346 arrived 74 days after the goods were delivered. How long does the vendor have to invoice?", "label": "LATE_INVOICE"}
+{"question": "Invoice INV-3108 for valves matches the contract and was raised within 13 days. When will it be paid?", "label": "OK"}
+{"question": "INV-6218 is correct on rate and timing. What are the payment terms?", "label": "OK"}
+{"question": "Invoice INV-4866 for copper wire matches the contract and was raised within 14 days. When will it be paid?", "label": "OK"}
+{"question": "INV-5891 includes a freight line of Rs 12,000 for valves. Is freight payable by us?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "INV-5114: vendor charged Rs 1,950/metre for steel pipes. What price did we agree in the contract?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "Invoice INV-2496 adds freight of Rs 12,000. Who pays for freight?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "INV-7077 is correct on rate and timing. What are the payment terms?", "label": "OK"}
+{"question": "Invoice INV-3677 bills copper wire at Rs 480 per metre. What is the contracted rate?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "INV-9254 looks like INV-4629: same PO number, same amount. How do we treat it?", "label": "DUPLICATE"}
+{"question": "Invoice INV-6107 bills cement bags at Rs 420 per bag. What is the contracted rate?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "INV-9501 is correct on rate and timing. What are the payment terms?", "label": "OK"}
+{"question": "Invoice INV-7825 for valves matches the contract and was raised within 22 days. When will it be paid?", "label": "OK"}
+{"question": "INV-2983 arrived 53 days after the goods were delivered. How long does the vendor have to invoice?", "label": "LATE_INVOICE"}
+{"question": "INV-6179 looks like INV-3473: same PO number, same amount. How do we treat it?", "label": "DUPLICATE"}
+{"question": "Invoice INV-2503 has the same PO and amount as INV-9691. What do we do with it?", "label": "DUPLICATE"}
+{"question": "INV-2063 is correct on rate and timing. What are the payment terms?", "label": "OK"}
+{"question": "INV-4826 includes a freight line of Rs 12,000 for cement bags. Is freight payable by us?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "Invoice INV-8679 adds freight of Rs 8,000. Who pays for freight?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "INV-2188: vendor charged Rs 1,950/metre for steel pipes. What price did we agree in the contract?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "INV-6549 includes a freight line of Rs 4,500 for cement bags. Is freight payable by us?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "Invoice INV-7912 bills steel pipes at Rs 1,950 per metre. What is the contracted rate?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "Invoice INV-5712 has the same PO and amount as INV-6119. What do we do with it?", "label": "DUPLICATE"}
+{"question": "Invoice INV-3001 adds freight of Rs 4,500. Who pays for freight?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "Invoice INV-8202 for copper wire matches the contract and was raised within 16 days. When will it be paid?", "label": "OK"}
+{"question": "INV-8532 arrived 58 days after the goods were delivered. How long does the vendor have to invoice?", "label": "LATE_INVOICE"}
+{"question": "INV-6055 is correct on rate and timing. What are the payment terms?", "label": "OK"}
+{"question": "Invoice INV-6413 bills cement bags at Rs 420 per bag. What is the contracted rate?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "INV-7543: vendor charged Rs 1,950/metre for steel pipes. What price did we agree in the contract?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "Invoice INV-2389 was raised 63 days after delivery. What is the deadline for invoices?", "label": "LATE_INVOICE"}
+{"question": "Invoice INV-1829 for copper wire matches the contract and was raised within 21 days. When will it be paid?", "label": "OK"}
+{"question": "Invoice INV-1803 adds freight of Rs 4,500. Who pays for freight?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "Invoice INV-5339 bills valves at Rs 3,450 per unit. What is the contracted rate?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "Invoice INV-7291 was raised 56 days after delivery. What is the deadline for invoices?", "label": "LATE_INVOICE"}
+{"question": "Invoice INV-5011 was raised 70 days after delivery. What is the deadline for invoices?", "label": "LATE_INVOICE"}
+{"question": "Invoice INV-2041 has the same PO and amount as INV-8802. What do we do with it?", "label": "DUPLICATE"}
+{"question": "Invoice INV-6120 has the same PO and amount as INV-7992. What do we do with it?", "label": "DUPLICATE"}
+{"question": "INV-7669: vendor charged Rs 3,450/unit for valves. What price did we agree in the contract?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "INV-3102 is correct on rate and timing. What are the payment terms?", "label": "OK"}
+{"question": "INV-1474 looks like INV-3955: same PO number, same amount. How do we treat it?", "label": "DUPLICATE"}
+{"question": "INV-7108 looks like INV-5634: same PO number, same amount. How do we treat it?", "label": "DUPLICATE"}
+{"question": "Invoice INV-2052 was raised 57 days after delivery. What is the deadline for invoices?", "label": "LATE_INVOICE"}
+{"question": "Invoice INV-1645 adds freight of Rs 12,000. Who pays for freight?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "Invoice INV-5279 was raised 68 days after delivery. What is the deadline for invoices?", "label": "LATE_INVOICE"}
+{"question": "INV-8066 arrived 73 days after the goods were delivered. How long does the vendor have to invoice?", "label": "LATE_INVOICE"}
+{"question": "INV-3463 looks like INV-6461: same PO number, same amount. How do we treat it?", "label": "DUPLICATE"}
+{"question": "INV-9270 arrived 66 days after the goods were delivered. How long does the vendor have to invoice?", "label": "LATE_INVOICE"}
+{"question": "Invoice INV-3549 has the same PO and amount as INV-3579. What do we do with it?", "label": "DUPLICATE"}
+{"question": "Invoice INV-4335 adds freight of Rs 8,000. Who pays for freight?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "INV-3185 is correct on rate and timing. What are the payment terms?", "label": "OK"}
+{"question": "Invoice INV-2290 bills copper wire at Rs 480 per metre. What is the contracted rate?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "Invoice INV-5961 for copper wire matches the contract and was raised within 18 days. When will it be paid?", "label": "OK"}
+{"question": "INV-1916: vendor charged Rs 3,450/unit for valves. What price did we agree in the contract?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "Invoice INV-2375 was raised 39 days after delivery. What is the deadline for invoices?", "label": "LATE_INVOICE"}
+{"question": "INV-2964: vendor charged Rs 1,950/metre for steel pipes. What price did we agree in the contract?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "INV-6576 arrived 69 days after the goods were delivered. How long does the vendor have to invoice?", "label": "LATE_INVOICE"}
+{"question": "Invoice INV-4824 adds freight of Rs 12,000. Who pays for freight?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "INV-2680 arrived 67 days after the goods were delivered. How long does the vendor have to invoice?", "label": "LATE_INVOICE"}
+{"question": "INV-3730 is correct on rate and timing. What are the payment terms?", "label": "OK"}
+{"question": "INV-2353 is correct on rate and timing. What are the payment terms?", "label": "OK"}
+{"question": "INV-3531 includes a freight line of Rs 8,000 for cement bags. Is freight payable by us?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "Invoice INV-1828 bills cement bags at Rs 420 per bag. What is the contracted rate?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "INV-8355 looks like INV-4833: same PO number, same amount. How do we treat it?", "label": "DUPLICATE"}
+{"question": "Invoice INV-4388 was raised 55 days after delivery. What is the deadline for invoices?", "label": "LATE_INVOICE"}
+{"question": "Invoice INV-6438 for cement bags matches the contract and was raised within 27 days. When will it be paid?", "label": "OK"}
+{"question": "Invoice INV-6912 for steel pipes matches the contract and was raised within 27 days. When will it be paid?", "label": "OK"}
+{"question": "Invoice INV-2402 was raised 77 days after delivery. What is the deadline for invoices?", "label": "LATE_INVOICE"}
+{"question": "INV-6231 is correct on rate and timing. What are the payment terms?", "label": "OK"}
+{"question": "INV-4249 arrived 68 days after the goods were delivered. How long does the vendor have to invoice?", "label": "LATE_INVOICE"}
+{"question": "Invoice INV-6383 adds freight of Rs 12,000. Who pays for freight?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "INV-1715 looks like INV-7731: same PO number, same amount. How do we treat it?", "label": "DUPLICATE"}
+{"question": "INV-9793 is correct on rate and timing. What are the payment terms?", "label": "OK"}
+{"question": "Invoice INV-6067 for cement bags matches the contract and was raised within 25 days. When will it be paid?", "label": "OK"}
+{"question": "Invoice INV-9488 for copper wire matches the contract and was raised within 7 days. When will it be paid?", "label": "OK"}
+{"question": "INV-3704 arrived 39 days after the goods were delivered. How long does the vendor have to invoice?", "label": "LATE_INVOICE"}
+{"question": "Invoice INV-9452 has the same PO and amount as INV-3042. What do we do with it?", "label": "DUPLICATE"}
+{"question": "INV-7653 arrived 31 days after the goods were delivered. How long does the vendor have to invoice?", "label": "LATE_INVOICE"}
+{"question": "INV-5133 arrived 61 days after the goods were delivered. How long does the vendor have to invoice?", "label": "LATE_INVOICE"}
+{"question": "INV-5295 includes a freight line of Rs 4,500 for copper wire. Is freight payable by us?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "INV-8814 arrived 53 days after the goods were delivered. How long does the vendor have to invoice?", "label": "LATE_INVOICE"}
+{"question": "Invoice INV-7965 was raised 42 days after delivery. What is the deadline for invoices?", "label": "LATE_INVOICE"}
+{"question": "INV-4441: vendor charged Rs 420/bag for cement bags. What price did we agree in the contract?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "Invoice INV-8213 adds freight of Rs 4,500. Who pays for freight?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "INV-4960 is correct on rate and timing. What are the payment terms?", "label": "OK"}
+{"question": "INV-8206 arrived 76 days after the goods were delivered. How long does the vendor have to invoice?", "label": "LATE_INVOICE"}
+{"question": "Invoice INV-7484 has the same PO and amount as INV-6083. What do we do with it?", "label": "DUPLICATE"}
+{"question": "INV-8702 is correct on rate and timing. What are the payment terms?", "label": "OK"}
+{"question": "Invoice INV-3972 has the same PO and amount as INV-3347. What do we do with it?", "label": "DUPLICATE"}
+{"question": "Invoice INV-6129 has the same PO and amount as INV-8033. What do we do with it?", "label": "DUPLICATE"}
+{"question": "INV-1672 looks like INV-8368: same PO number, same amount. How do we treat it?", "label": "DUPLICATE"}
+{"question": "INV-8218 looks like INV-8564: same PO number, same amount. How do we treat it?", "label": "DUPLICATE"}
+{"question": "INV-2180 looks like INV-7505: same PO number, same amount. How do we treat it?", "label": "DUPLICATE"}
+{"question": "INV-9041 arrived 32 days after the goods were delivered. How long does the vendor have to invoice?", "label": "LATE_INVOICE"}
+{"question": "INV-9697 includes a freight line of Rs 4,500 for cement bags. Is freight payable by us?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "INV-1470 arrived 51 days after the goods were delivered. How long does the vendor have to invoice?", "label": "LATE_INVOICE"}
+{"question": "Invoice INV-4115 adds freight of Rs 12,000. Who pays for freight?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "Invoice INV-8483 adds freight of Rs 12,000. Who pays for freight?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "INV-5616: vendor charged Rs 3,450/unit for valves. What price did we agree in the contract?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "Invoice INV-4261 for steel pipes matches the contract and was raised within 18 days. When will it be paid?", "label": "OK"}
+{"question": "Invoice INV-5494 was raised 34 days after delivery. What is the deadline for invoices?", "label": "LATE_INVOICE"}
+{"question": "INV-5847 includes a freight line of Rs 12,000 for valves. Is freight payable by us?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "INV-3492 includes a freight line of Rs 12,000 for valves. Is freight payable by us?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "Invoice INV-9394 has the same PO and amount as INV-2864. What do we do with it?", "label": "DUPLICATE"}
+{"question": "Invoice INV-9289 was raised 31 days after delivery. What is the deadline for invoices?", "label": "LATE_INVOICE"}
+{"question": "INV-1410 includes a freight line of Rs 12,000 for cement bags. Is freight payable by us?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "INV-1727 arrived 31 days after the goods were delivered. How long does the vendor have to invoice?", "label": "LATE_INVOICE"}
+{"question": "Invoice INV-8237 adds freight of Rs 12,000. Who pays for freight?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "INV-1936: vendor charged Rs 480/metre for copper wire. What price did we agree in the contract?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "Invoice INV-3902 has the same PO and amount as INV-9095. What do we do with it?", "label": "DUPLICATE"}
+{"question": "INV-7252: vendor charged Rs 1,950/metre for steel pipes. What price did we agree in the contract?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "Invoice INV-1641 has the same PO and amount as INV-5059. What do we do with it?", "label": "DUPLICATE"}
+{"question": "INV-2079 looks like INV-6401: same PO number, same amount. How do we treat it?", "label": "DUPLICATE"}
+{"question": "Invoice INV-1510 for copper wire matches the contract and was raised within 23 days. When will it be paid?", "label": "OK"}
+{"question": "Invoice INV-8406 for valves matches the contract and was raised within 16 days. When will it be paid?", "label": "OK"}
+{"question": "INV-9903 includes a freight line of Rs 4,500 for copper wire. Is freight payable by us?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "INV-5012 is correct on rate and timing. What are the payment terms?", "label": "OK"}
+{"question": "INV-8398 looks like INV-4743: same PO number, same amount. How do we treat it?", "label": "DUPLICATE"}
+{"question": "Invoice INV-4271 has the same PO and amount as INV-3267. What do we do with it?", "label": "DUPLICATE"}
+{"question": "Invoice INV-6314 adds freight of Rs 8,000. Who pays for freight?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "INV-6995 is correct on rate and timing. What are the payment terms?", "label": "OK"}
+{"question": "INV-6139 arrived 69 days after the goods were delivered. How long does the vendor have to invoice?", "label": "LATE_INVOICE"}
+{"question": "INV-2443 looks like INV-8155: same PO number, same amount. How do we treat it?", "label": "DUPLICATE"}
+{"question": "INV-2317 includes a freight line of Rs 8,000 for valves. Is freight payable by us?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "INV-9565: vendor charged Rs 3,450/unit for valves. What price did we agree in the contract?", "label": "RATE_ABOVE_CONTRACT"}
+{"question": "INV-1659 includes a freight line of Rs 12,000 for valves. Is freight payable by us?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "Invoice INV-6096 was raised 68 days after delivery. What is the deadline for invoices?", "label": "LATE_INVOICE"}
+{"question": "Invoice INV-9494 adds freight of Rs 8,000. Who pays for freight?", "label": "FREIGHT_NOT_ALLOWED"}
+{"question": "Invoice INV-7224 bills steel pipes at Rs 1,950 per metre. What is the contracted rate?", "label": "RATE_ABOVE_CONTRACT"}

@@ -1,0 +1,25 @@
+{"question": "Invoice INV-3532 bills steel pipes at Rs 1,950 per metre. What is the contracted rate?", "label": "RATE_ABOVE_CONTRACT", "fact": "1,850", "source": "contract_rates.md"}
+{"question": "INV-3938: vendor charged Rs 480/metre for copper wire. What price did we agree in the contract?", "label": "RATE_ABOVE_CONTRACT", "fact": "420", "source": "contract_rates.md"}
+{"question": "The unit price on INV-5371 for cement bags looks high at Rs 420. What should we be paying per bag?", "label": "RATE_ABOVE_CONTRACT", "fact": "390", "source": "contract_rates.md"}
+{"question": "The unit price on INV-4644 for copper wire looks high at Rs 480. What should we be paying per metre?", "label": "RATE_ABOVE_CONTRACT", "fact": "420", "source": "contract_rates.md"}
+{"question": "The unit price on INV-1387 for valves looks high at Rs 3,450. What should we be paying per unit?", "label": "RATE_ABOVE_CONTRACT", "fact": "3,200", "source": "contract_rates.md"}
+{"question": "Invoice INV-5066 was raised 66 days after delivery. What is the deadline for invoices?", "label": "LATE_INVOICE", "fact": "30 days", "source": "invoicing_rules.md"}
+{"question": "INV-9561 arrived 59 days after the goods were delivered. How long does the vendor have to invoice?", "label": "LATE_INVOICE", "fact": "30 days", "source": "invoicing_rules.md"}
+{"question": "Delivery was in March but INV-6003 came 70 days later. Is there a time limit for raising it?", "label": "LATE_INVOICE", "fact": "30 days", "source": "invoicing_rules.md"}
+{"question": "Delivery was in March but INV-5335 came 41 days later. Is there a time limit for raising it?", "label": "LATE_INVOICE", "fact": "30 days", "source": "invoicing_rules.md"}
+{"question": "Delivery was in March but INV-3564 came 57 days later. Is there a time limit for raising it?", "label": "LATE_INVOICE", "fact": "30 days", "source": "invoicing_rules.md"}
+{"question": "Invoice INV-1828 adds freight of Rs 12,000. Who pays for freight?", "label": "FREIGHT_NOT_ALLOWED", "fact": "vendor pays", "source": "freight_policy.md"}
+{"question": "INV-4394 includes a freight line of Rs 4,500 for steel pipes. Is freight payable by us?", "label": "FREIGHT_NOT_ALLOWED", "fact": "vendor pays", "source": "freight_policy.md"}
+{"question": "There is a Rs 8,000 transport charge on INV-5542. Who covers transport costs?", "label": "FREIGHT_NOT_ALLOWED", "fact": "vendor pays", "source": "freight_policy.md"}
+{"question": "There is a Rs 4,500 transport charge on INV-1422. Who covers transport costs?", "label": "FREIGHT_NOT_ALLOWED", "fact": "vendor pays", "source": "freight_policy.md"}
+{"question": "There is a Rs 4,500 transport charge on INV-1258. Who covers transport costs?", "label": "FREIGHT_NOT_ALLOWED", "fact": "vendor pays", "source": "freight_policy.md"}
+{"question": "Invoice INV-9410 has the same PO and amount as INV-3414. What do we do with it?", "label": "DUPLICATE", "fact": "on hold", "source": "duplicate_invoices.md"}
+{"question": "INV-1436 looks like INV-7797: same PO number, same amount. How do we treat it?", "label": "DUPLICATE", "fact": "on hold", "source": "duplicate_invoices.md"}
+{"question": "We received INV-7326 and INV-2337 for one purchase order with identical totals. What is the process?", "label": "DUPLICATE", "fact": "on hold", "source": "duplicate_invoices.md"}
+{"question": "We received INV-6493 and INV-3392 for one purchase order with identical totals. What is the process?", "label": "DUPLICATE", "fact": "on hold", "source": "duplicate_invoices.md"}
+{"question": "We received INV-8685 and INV-8349 for one purchase order with identical totals. What is the process?", "label": "DUPLICATE", "fact": "on hold", "source": "duplicate_invoices.md"}
+{"question": "Invoice INV-9311 for valves matches the contract and was raised within 17 days. When will it be paid?", "label": "OK", "fact": "45 days", "source": "payment_terms.md"}
+{"question": "INV-8780 is correct on rate and timing. What are the payment terms?", "label": "OK", "fact": "45 days", "source": "payment_terms.md"}
+{"question": "Everything on INV-6040 for copper wire checks out. How soon do we pay a valid invoice?", "label": "OK", "fact": "45 days", "source": "payment_terms.md"}
+{"question": "Everything on INV-1841 for cement bags checks out. How soon do we pay a valid invoice?", "label": "OK", "fact": "45 days", "source": "payment_terms.md"}
+{"question": "Everything on INV-3421 for copper wire checks out. How soon do we pay a valid invoice?", "label": "OK", "fact": "45 days", "source": "payment_terms.md"}

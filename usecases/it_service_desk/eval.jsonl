@@ -1,0 +1,20 @@
+{"question": "The payroll portal is down for the whole Noida office. What happens first?", "label": "P1_OUTAGE", "fact": "15 minutes", "source": "kb_outage.md"}
+{"question": "Nobody in finance can open Teams; it has been down for 20 minutes. What is the process?", "label": "P1_OUTAGE", "fact": "15 minutes", "source": "kb_outage.md"}
+{"question": "Hundreds of users report SAP is not loading at all. How fast is the bridge opened?", "label": "P1_OUTAGE", "fact": "15 minutes", "source": "kb_outage.md"}
+{"question": "Hundreds of users report the payroll portal is not loading at all. How fast is the bridge opened?", "label": "P1_OUTAGE", "fact": "15 minutes", "source": "kb_outage.md"}
+{"question": "Hundreds of users report the CRM is not loading at all. How fast is the bridge opened?", "label": "P1_OUTAGE", "fact": "15 minutes", "source": "kb_outage.md"}
+{"question": "I got a phishing email asking for my the CRM password. What should I do?", "label": "P2_SECURITY", "fact": "Report Phish", "source": "kb_phishing.md"}
+{"question": "Suspicious phishing link pretending to be SAP. How do I report it?", "label": "P2_SECURITY", "fact": "Report Phish", "source": "kb_phishing.md"}
+{"question": "An email that claims to be from the expense tool wants me to confirm my login on a strange site. What now?", "label": "P2_SECURITY", "fact": "Report Phish", "source": "kb_phishing.md"}
+{"question": "An email that claims to be from SAP wants me to confirm my login on a strange site. What now?", "label": "P2_SECURITY", "fact": "Report Phish", "source": "kb_phishing.md"}
+{"question": "An email that claims to be from Teams wants me to confirm my login on a strange site. What now?", "label": "P2_SECURITY", "fact": "Report Phish", "source": "kb_phishing.md"}
+{"question": "My the CRM account is locked after wrong passwords. How do I get back in?", "label": "P3_ACCESS", "fact": "self-service password reset", "source": "kb_access.md"}
+{"question": "Locked out of the CRM. Where do I reset my password?", "label": "P3_ACCESS", "fact": "self-service password reset", "source": "kb_access.md"}
+{"question": "I forgot my login for the payroll portal and can't sign in. How can I fix it myself?", "label": "P3_ACCESS", "fact": "self-service password reset", "source": "kb_access.md"}
+{"question": "I forgot my login for SAP and can't sign in. How can I fix it myself?", "label": "P3_ACCESS", "fact": "self-service password reset", "source": "kb_access.md"}
+{"question": "I forgot my login for SAP and can't sign in. How can I fix it myself?", "label": "P3_ACCESS", "fact": "self-service password reset", "source": "kb_access.md"}
+{"question": "How do I add a shared mailbox in the payroll portal?", "label": "P4_HOW_TO", "fact": "KB-404", "source": "kb_howto.md"}
+{"question": "Where can I find steps to add a shared mailbox for my team?", "label": "P4_HOW_TO", "fact": "KB-404", "source": "kb_howto.md"}
+{"question": "Can you guide me to set up a team inbox next to my own in Outlook?", "label": "P4_HOW_TO", "fact": "KB-404", "source": "kb_howto.md"}
+{"question": "Can you guide me to set up a team inbox next to my own in the CRM?", "label": "P4_HOW_TO", "fact": "KB-404", "source": "kb_howto.md"}
+{"question": "Can you guide me to set up a team inbox next to my own in SAP?", "label": "P4_HOW_TO", "fact": "KB-404", "source": "kb_howto.md"}

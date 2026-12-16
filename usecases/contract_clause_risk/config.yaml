@@ -1,0 +1,20 @@
+title: Contract clause risk review
+industry: Legal and risk
+problem: The legal team reviews vendor contracts against the company playbook. Each
+  clause gets one risk code, and the reviewer needs the playbook position to push
+  back.
+labels:
+- LIABILITY_HIGH
+- IP_HIGH
+- RENEWAL_MEDIUM
+- PAYMENT_LOW
+few_shot_cues:
+  liability: LIABILITY_HIGH
+  renew: RENEWAL_MEDIUM
+zero_shot_cues:
+  liability: Risky
+  intellectual: Ownership
+  renew: Renewal
+  pay: Commercial
+default_label: PAYMENT_LOW
+generic_answer: This clause should be reviewed by the legal team before signing.

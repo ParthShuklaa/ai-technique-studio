@@ -1,0 +1,20 @@
+title: IT service desk triage
+industry: IT operations
+problem: The service desk receives hundreds of tickets a day. Each ticket needs the
+  right priority code and the first step from the knowledge base, so it reaches the
+  right team fast.
+labels:
+- P1_OUTAGE
+- P2_SECURITY
+- P3_ACCESS
+- P4_HOW_TO
+few_shot_cues:
+  phishing: P2_SECURITY
+  down for: P1_OUTAGE
+zero_shot_cues:
+  down: Critical
+  phish: Security
+  locked: Login problem
+  how do: Question
+default_label: P4_HOW_TO
+generic_answer: Please restart your device and raise a ticket if the problem continues.

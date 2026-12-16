@@ -1,0 +1,20 @@
+title: HR leave policy assistant
+industry: Human resources
+problem: Employees ask the HR desk the same leave questions every day. Each question
+  must be routed to one leave category, and the answer must come from the current
+  policy.
+labels:
+- CASUAL_LEAVE
+- SICK_LEAVE
+- EARNED_LEAVE
+- WORK_FROM_HOME
+few_shot_cues:
+  sick: SICK_LEAVE
+  from home: WORK_FROM_HOME
+zero_shot_cues:
+  sick: Medical
+  home: Remote work
+  carry: Annual leave
+  casual: Personal
+default_label: CASUAL_LEAVE
+generic_answer: Leave rules vary by company; please check with your manager or HR.
