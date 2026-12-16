@@ -53,6 +53,10 @@ Follow **docs/LAB_GUIDE.md**. Each page has a 🧪 Lab panel with the steps and 
 
 Ten step-by-step Colab notebooks (no keys needed) are in [`day2-colab-demos/`](day2-colab-demos/README.md), each with an **Open in Colab** link.
 
+## Day 2 bridge sample (Node + Python)
+
+[`day2-bridge-sample/`](day2-bridge-sample/README.md): Express `/api/ask` calling a Python agent with SLM-first, LLM-fallback routing, with run steps, exercises and the Day 2 commit-and-submit checklist. Practice only; Day 2 is evaluated in your capstone repo.
+
 ## Model modes (set in `.env`)
 
 | `LLM_MODE` | What it does | Needs |
