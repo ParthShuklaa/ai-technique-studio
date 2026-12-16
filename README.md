@@ -49,6 +49,10 @@ Follow **docs/LAB_GUIDE.md**. Each page has a 🧪 Lab panel with the steps and 
 | 4 Compare | All techniques on the same questions | Trade-offs in quality and cost; why combine |
 | 5 Decide and report | Decision guide, download the report | How to justify a technique to a client |
 
+## Day 2 Colab demos
+
+Ten step-by-step Colab notebooks (no keys needed) are in [`day2-colab-demos/`](day2-colab-demos/README.md), each with an **Open in Colab** link.
+
 ## Model modes (set in `.env`)
 
 | `LLM_MODE` | What it does | Needs |
